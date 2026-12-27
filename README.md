@@ -22,3 +22,13 @@ See audit-reports/ for templates, the DePIN/RWA checklist, and Foundry audit wor
 - [Auditing NUVA's nvPRIME Vault: Dust Redemption Bug in a Pinned-Price ERC-4626 (Foundry PoC)](https://dev.to/tradarsoy/auditing-nuvas-nvprime-vault-dust-redemption-bug-in-a-pinned-price-erc-4626-foundry-poc-8ek)
 
 - [NUVA DedicatedVaultRouter + RedemptionProxy — Post-Audit Verification](https://github.com/vaultvult/web3-security-research/tree/main/audit-reports/2026-12-28-nuva-router-proxy)
+
+## Audit Reports Index
+
+| Date | Target | Report | PoC |
+|---|---|---|---|
+| 2026-12-27 | SolarVault (practice) | [report](audit-reports/2026-12-27-depin-rwa-starter/AUDIT_REPORT.md) | [test](audit-reports/2026-12-27-depin-rwa-starter/test/SolarVault.t.sol) |
+| 2026-12-28 | Provenance hastra-eth-vault | [report](audit-reports/2026-12-28-hastra-eth-vault/AUDIT_REPORT.md) | [test](audit-reports/2026-12-28-hastra-eth-vault/test/hastra_audit_poc/PoC.test.ts) |
+| 2026-12-28 | NUVA nvPRIME vault | [report](audit-reports/2026-12-28-nuva-prime-vault/AUDIT_REPORT.md) | [test](audit-reports/2026-12-28-nuva-prime-vault/test/NuvaVaultRedeemRounding.t.sol) |
+| 2026-12-28 | NUVA DedicatedVaultRouter + RedemptionProxy | [report](audit-reports/2026-12-28-nuva-router-proxy/AUDIT_REPORT.md) | read-only verification |
+| 2026-12-28 | NUVA nvYLDS bridge (Depositor + Withdrawal) | [report](audit-reports/2026-12-28-nuva-ylds-bridge/AUDIT_REPORT.md) | [test](audit-reports/2026-12-28-nuva-ylds-bridge/test/YldsDepositorWithdrawal.t.sol) |
