@@ -15,3 +15,7 @@ Welcome to my security research portfolio. This repository contains Proof-of-Con
 ## Audit Reports
 
 See audit-reports/ for templates, the DePIN/RWA checklist, and Foundry audit workspaces.
+
+## Writing
+
+- [Auditing an RWA Vault: 3 Reproducible PoCs in Hardhat (Provenance hastra-eth-vault)](https://dev.to/tradarsoy/auditing-an-rwa-vault-3-reproducible-pocs-in-hardhat-provenance-hastra-eth-vault-4bhp)
