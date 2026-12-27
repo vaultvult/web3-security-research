@@ -20,3 +20,5 @@ See audit-reports/ for templates, the DePIN/RWA checklist, and Foundry audit wor
 
 - [Auditing an RWA Vault: 3 Reproducible PoCs in Hardhat (Provenance hastra-eth-vault)](https://dev.to/tradarsoy/auditing-an-rwa-vault-3-reproducible-pocs-in-hardhat-provenance-hastra-eth-vault-4bhp)
 - [Auditing NUVA's nvPRIME Vault: Dust Redemption Bug in a Pinned-Price ERC-4626 (Foundry PoC)](https://dev.to/tradarsoy/auditing-nuvas-nvprime-vault-dust-redemption-bug-in-a-pinned-price-erc-4626-foundry-poc-8ek)
+
+- [NUVA DedicatedVaultRouter + RedemptionProxy — Post-Audit Verification](https://github.com/vaultvult/web3-security-research/tree/main/audit-reports/2026-12-28-nuva-router-proxy)
