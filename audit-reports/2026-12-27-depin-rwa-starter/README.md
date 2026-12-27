@@ -1,8 +1,11 @@
 # DePIN / RWA Audit Starter
 
-Ready-to-run Foundry workspace for self-initiated DePIN/RWA audits.
+Worked example of a self-initiated audit using Foundry.
 
-Replace src/SolarVault.sol with the target contract, add PoC tests in test/, then run:
+- `src/SolarVault.sol` — practice target (intentional weaknesses)
+- `test/SolarVault.t.sol` — PoC tests
+- `AUDIT_REPORT.md` — completed practice report
+
+Run:
 
     forge test -vvv
-    forge test --fuzz-runs 10000
