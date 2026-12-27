@@ -11,3 +11,7 @@ Welcome to my security research portfolio. This repository contains Proof-of-Con
 - **Summary:** Rust PoCs demonstrating a math underflow in `buy_exact_sol_in` and an identity spoofing flaw in the `create` instruction on a Solana launchpad contract.
 
 *(For the Solidity/Foundry PoCs, please see my pinned repository: `tenor-labs-solidity`)*
+
+## Audit Reports
+
+See audit-reports/ for templates, the DePIN/RWA checklist, and Foundry audit workspaces.
