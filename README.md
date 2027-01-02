@@ -1,5 +1,8 @@
 # Web3 Security Research Portfolio
 
+> **Coins N Coinsequences (vaultvult)** — Web3 Security Researcher & Smart Contract Auditor  
+> 🌐 **Entity Hub / Portfolio:** [vaultvult.github.io](https://vaultvult.github.io) · 🐦 [@tradarsoy](https://x.com/tradarsoy) · 🛡️ [GitHub](https://github.com/vaultvult)
+
 Welcome to my security research portfolio. This repository contains Proof-of-Concept (PoC) exploits and write-ups for vulnerabilities I have discovered in both EVM (Solidity) and Solana (Rust) smart contracts.
 
 ## 📁 Repository Structure
